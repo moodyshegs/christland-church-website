@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#075b35">
+  <title>Christland Christian Centre</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      color: #26352d;
+      background: #fff;
+      line-height: 1.6;
+    }
+    header {
+      background: #075b35;
+      color: white;
+      padding: 22px 7%;
+      text-align: center;
+    }
+    header h1 { font-size: 27px; }
+    header p { color: #f3d77b; margin-top: 5px; }
+    nav {
+      background: #064629;
+      padding: 12px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-size: 14px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #075b35, #11844e);
+      color: white;
+      text-align: center;
+      padding: 90px 20px;
+    }
+    .hero h2 { font-size: clamp(32px, 6vw, 52px); }
+    .hero p { margin: 15px auto 25px; max-width: 650px; }
+    .button {
+      display: inline-block;
+      background: #e8c45d;
+      color: #173b27;
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section { padding: 55px 8%; text-align: center; }
+    section h2 { color: #075b35; margin-bottom: 15px; }
+    .countdown {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin: 25px auto;
+    }
+    .countdown div {
+      background: #075b35;
+      color: white;
+      min-width: 85px;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    .countdown strong { display: block; font-size: 30px; }
+    .services { background: #f5f8f5; }
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 25px;
+    }
+    .service-card {
+      background: white;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 3px 15px #0000000c;
+    }
+    footer {
+      background: #064629;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+    @media(max-width:600px) {
+      nav a { display: inline-block; margin: 5px 8px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>CHRISTLAND CHRISTIAN CENTRE</h1>
+  <p>Christland Mercyland</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About Us</a>
+  <a href="#services">Services</a>
+  <a href="#festival">African Praise Festival</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+  <h2>Welcome to Christland Christian Centre</h2>
+  <p>A place of God's presence, mercy, worship and transformation.</p>
+  <a class="button" href="#services">Join Us for Worship</a>
+</div>
+
+<section id="about">
+  <h2>Welcome to Christland</h2>
+  <p>We are a Christian family committed to worship, prayer, the Word of God and sharing the love of Christ with our community and the world.</p>
+</section>
+
+<section id="festival" class="services">
+  <h2>African Praise Festival 2027</h2>
+  <p>Join us as we celebrate God through powerful African praise and worship.</p>
+  <div class="countdown">
+    <div><strong id="days">--</strong>Days</div>
+    <div><strong id="hours">--</strong>Hours</div>
+    <div><strong id="minutes">--</strong>Minutes</div>
+    <div><strong id="seconds">--</strong>Seconds</div>
+  </div>
+  <p id="festival-message">Counting down to October 1, 2027!</p>
+</section>
+
+<section id="services">
+  <h2>Our Weekly Services</h2>
+  <div class="service-grid">
+    <div class="service-card">
+      <h3>Sunday Worship</h3>
+      <p>Every Sunday · 9:00 AM</p>
+    </div>
+    <div class="service-card">
+      <h3>Bible Study</h3>
+      <p>Every Thursday · 5:00 PM</p>
+    </div>
+    <div class="service-card">
+      <h3>Mercy For All</h3>
+      <p>Every Friday · 10:00–11:30 AM</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Visit Us</h2>
+  <p>Main Auditorium, Be-wise Street, behind Eucharistic College, off Asa-Dam Road, Ilorin, Kwara State, Nigeria.</p>
+  <p>Email: christlandchristiancenter@gmail.com</p>
+</section>
+
+<footer>
+  <p>Christland Christian Centre · Christland Mercyland</p>
+  <p>© 2026 Christland Christian Centre. All rights reserved.</p>
+</footer>
+
+<script>
+  const targetDate = new Date("2027-10-01T00:00:00+01:00").getTime();
+
+  function updateCountdown() {
+    const remaining = targetDate - Date.now();
+
+    if (remaining <= 0) {
+      ["days", "hours", "minutes", "seconds"].forEach(id => {
+        document.getElementById(id).textContent = "0";
+      });
+      document.getElementById("festival-message").textContent =
+        "Today is African Praise Festival! Let the celebration begin!";
+      return;
+    }
+
+    document.getElementById("days").textContent =
+      Math.floor(remaining / 86400000);
+    document.getElementById("hours").textContent =
+      Math.floor((remaining % 86400000) / 3600000);
+    document.getElementById("minutes").textContent =
+      Math.floor((remaining % 3600000) / 60000);
+    document.getElementById("seconds").textContent =
+      Math.floor((remaining % 60000) / 1000);
+  }
+
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+</script>
+
+</body>
+</html>
