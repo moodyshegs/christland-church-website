@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Admin Login | Christland Christian Centre</title>
+
+    <link rel="stylesheet" href="admin.css">
+    <script src="admin.js" defer></script>
+</head>
+
+<body>
+
+    <main class="login-card">
+
+        <img
+            src="../assets/images/christland-logo.jpeg"
+            alt="Christland Christian Centre Logo"
+            class="logo"
+        >
+
+        <h1>Administration Portal</h1>
+
+        <p class="subtitle">
+            Christland Christian Centre
+        </p>
+
+        <form id="login-form">
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your administrator email"
+                    autocomplete="username"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+            </div>
+
+            <button type="submit" id="login-button">
+                Sign In
+            </button>
+
+            <p id="login-message" role="status"></p>
+
+        </form>
+
+        <p class="notice">
+            This portal is reserved for authorised
+            Christland Christian Centre administrators.
+        </p>
+
+        <a href="../index.html" class="back-link">
+            ← Return to Website
+        </a>
+
+    </main>
+
+</body>
+</html>
