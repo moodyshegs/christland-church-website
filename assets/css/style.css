@@ -579,3 +579,174 @@ button {
         padding: 60px 0;
     }
 }
+/* QUICK CHURCH INFORMATION */
+.quick-info {
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 5px 20px rgba(0,0,0,.05);
+    position: relative;
+    z-index: 5;
+}
+
+.quick-info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+
+.quick-info-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px;
+}
+
+.quick-info-icon {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--pale);
+    color: var(--gold);
+    font-size: 22px;
+}
+
+.quick-info-item h3 {
+    color: var(--green);
+    font-size: 14px;
+    margin-bottom: 2px;
+}
+
+.quick-info-item p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+@media (max-width: 850px) {
+    .quick-info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .quick-info-grid {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+}
+
+/* ==========================================
+   HOMEPAGE VISUAL ENHANCEMENTS
+========================================== */
+
+/* Welcome and section headings */
+.section-heading h2,
+.section-title {
+    letter-spacing: -0.7px;
+}
+
+.section-heading p {
+    max-width: 680px;
+    margin: 0 auto;
+    line-height: 1.9;
+}
+
+/* Elegant information cards */
+.card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 14px;
+    padding: 32px 27px;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: var(--gold);
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.12);
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    line-height: 1.8;
+}
+
+/* Service time highlights */
+.event-time {
+    display: inline-block;
+    background: var(--pale);
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+/* Levite Grace feature */
+.outreach-art {
+    position: relative;
+    min-height: 360px;
+    border: 5px solid #e8f1e9;
+    border-radius: 18px;
+    font-size: 32px;
+    letter-spacing: 2px;
+    box-shadow: var(--shadow);
+}
+
+/* Bishop introduction */
+.portrait-placeholder {
+    border: 5px solid white;
+    box-shadow: var(--shadow);
+    border-radius: 18px;
+}
+
+/* Section buttons */
+.section-cta .btn {
+    margin-top: 12px;
+}
+
+/* Countdown enhancement */
+.countdown-unit {
+    min-width: 105px;
+    padding: 20px 15px;
+    transition: transform .25s ease;
+}
+
+.countdown-unit:hover {
+    transform: translateY(-5px);
+}
+
+.countdown-unit strong {
+    font-variant-numeric: tabular-nums;
+}
+
+/* Mobile adjustments */
+@media (max-width: 620px) {
+    .card {
+        padding: 26px 22px;
+    }
+
+    .outreach-art,
+    .portrait-placeholder {
+        min-height: 260px;
+    }
+
+    .countdown-unit {
+        min-width: 75px;
+    }
+}
