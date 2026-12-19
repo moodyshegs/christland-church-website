@@ -1,36 +1,174 @@
-:root{--green:#087443;--deep:#043b25;--pale:#eaf4ed;--gold:#d9b653;--cream:#faf9f3;--ink:#28362e;--muted:#68756c;--line:#e6eae6;--shadow:0 8px 28px rgba(0,0,0,.08)}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.7;background:#fff}a{text-decoration:none;color:inherit}img{max-width:100%;display:block}button{font:inherit}.container{width:min(1120px,90%);margin:auto}.section{padding:76px 0}.bg-light{background:var(--cream)}.text-center{text-align:center}.text-green{color:var(--green)}.eyebrow{color:#98772a;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.section-heading{max-width:740px;text-align:center;margin:0 auto 38px}.section-heading h2,.section-title{font-size:clamp(28px,4vw,42px);line-height:1.2;color:var(--green);margin:10px 0 14px}.section-heading p{color:var(--muted)}.btn{display:inline-block;padding:13px 24px;border-radius:5px;font-weight:700;margin:8px 8px 0 0;transition:.2s}.btn-primary{background:var(--green);color:white}.btn-primary:hover{background:var(--deep);transform:translateY(-2px)}.btn-gold{background:var(--gold);color:var(--deep)}.btn-outline{border:1px solid var(--green);color:var(--green)}.grid{display:grid;gap:22px}.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}.align-center{align-items:center}.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:28px;box-shadow:var(--shadow)}.card h3{color:var(--green);margin-bottom:8px}.card p{color:var(--muted)}.site-header{position:sticky;top:0;z-index:100;background:#fff;box-shadow:0 2px 14px #00000012}.header-inner{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand strong{display:block;color:var(--green);font-size:16px;line-height:1.3}.brand small{color:#98772a;letter-spacing:1.5px;font-size:10px}.main-nav{display:flex;align-items:center;gap:17px}.main-nav a{font-size:12px;font-weight:700}.main-nav a:hover,.main-nav a.active{color:var(--green)}.menu-toggle{display:none;background:var(--green);color:white;border:0;border-radius:5px;padding:8px 12px;font-size:20px}.page-banner{padding:85px 0;background:linear-gradient(120deg,var(--deep),var(--green));color:white;text-align:center}.page-banner h1{font-size:clamp(32px,5vw,52px);line-height:1.2;margin:10px 0}.page-banner p{color:#e4eee7}.page-banner .eyebrow{color:var(--gold)}.hero{padding:105px 0;background:linear-gradient(120deg,#043b25eF,#087443d9),url('../images/hero-placeholder.svg') center/cover;color:white}.hero h1{font-size:clamp(36px,6vw,62px);line-height:1.1;max-width:760px;margin:12px 0}.hero p{max-width:640px;color:#e7f0e9;font-size:18px}.hero .eyebrow{color:var(--gold)}.hero-actions{margin-top:22px}.countdown-wrap{background:var(--deep);color:white;text-align:center;padding:55px 0}.countdown-wrap h2{font-size:clamp(26px,4vw,38px);margin:8px 0}.countdown{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:25px auto}.countdown-unit{background:#ffffff12;border:1px solid #ffffff2b;border-radius:9px;padding:16px;min-width:90px}.countdown-unit strong{display:block;font-size:32px;color:var(--gold);line-height:1.2}.countdown-unit span{font-size:12px}.event-time{color:#98772a;font-weight:700;margin:5px 0 10px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px;padding-bottom:30px}.site-footer{background:var(--deep);color:white;padding:45px 0 20px}.site-footer h3{color:var(--gold);margin-bottom:10px}.site-footer p,.site-footer a{font-size:14px;color:#d0ddd4}.site-footer a{display:block;margin:6px 0}.copyright{border-top:1px solid #ffffff30;padding-top:18px;text-align:center;font-size:12px;color:#bdcbbf}.portrait-placeholder,.outreach-art{min-height:330px;border-radius:12px;background:linear-gradient(140deg,#eaf4ed,#c9dfce);display:grid;place-content:center;text-align:center;color:var(--green);font-size:24px;font-weight:800;padding:25px}.outreach-art{background:linear-gradient(140deg,#075b35,#0c8b51);color:white}.outreach-art span{font-size:14px;color:#f1d982}.gallery-empty{padding:55px 20px;text-align:center;background:var(--cream);border:1px dashed #b7c8ba;border-radius:12px}.gallery-symbol{font-size:42px;color:var(--gold)}.notice-text{margin-top:20px;color:var(--muted);font-size:13px}.contact-subhead{margin-top:22px;color:var(--green)}.section-cta{margin-top:28px}.countdown-message{color:#e5eee7}
-@media(max-width:900px){.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:82px;left:0;width:100%;padding:14px 5%;background:white;flex-direction:column;align-items:stretch;gap:0}.main-nav.open{display:flex}.main-nav a{padding:11px 5px;border-bottom:1px solid var(--line)}.grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.section{padding:55px 0}.grid-2,.grid-3,.footer-grid{grid-template-columns:1fr}.hero{padding:75px 0}.brand strong{font-size:13px}.countdown-unit{min-width:72px;padding:12px}.countdown-unit strong{font-size:26px}}
-/* Christland Christian Centre Logo */
-.site-logo {
-    display: flex;
+
+/* ==================================================
+   CHRISTLAND CHRISTIAN CENTRE
+   MAIN WEBSITE STYLESHEET
+================================================== */
+
+/* 1. COLOURS AND GLOBAL SETTINGS */
+:root {
+    --green: #087443;
+    --deep: #043b25;
+    --pale: #eaf4ed;
+    --gold: #d9b653;
+    --cream: #faf9f3;
+    --ink: #28362e;
+    --muted: #68756c;
+    --line: #e6eae6;
+    --shadow: 0 8px 28px rgba(0,0,0,.08);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--ink);
+    line-height: 1.7;
+    background: #fff;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    font: inherit;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: auto;
+}
+
+/* 2. GENERAL SECTIONS */
+.section {
+    padding: 76px 0;
+}
+
+.bg-light {
+    background: var(--cream);
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-green {
+    color: var(--green);
+}
+
+.eyebrow {
+    color: #98772a;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-heading {
+    max-width: 740px;
+    text-align: center;
+    margin: 0 auto 38px;
+}
+
+.section-heading h2,
+.section-title {
+    font-size: clamp(28px, 4vw, 42px);
+    line-height: 1.2;
+    color: var(--green);
+    margin: 10px 0 14px;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+/* 3. BUTTONS */
+.btn {
+    display: inline-block;
+    padding: 13px 24px;
+    border-radius: 5px;
+    font-weight: 700;
+    margin: 8px 8px 0 0;
+    transition: .25s ease;
+}
+
+.btn-primary {
+    background: var(--green);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--deep);
+    transform: translateY(-2px);
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: var(--deep);
+}
+
+.btn-outline {
+    border: 1px solid var(--green);
+    color: var(--green);
+}
+
+/* 4. GRID AND CARDS */
+.grid {
+    display: grid;
+    gap: 22px;
+}
+
+.grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.align-center {
     align-items: center;
-    gap: 12px;
 }
 
-.site-logo img {
-    width: 65px;
-    height: 65px;
-    object-fit: contain;
-    border-radius: 50%;
+.card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 28px;
+    box-shadow: var(--shadow);
 }
 
-@media (max-width: 600px) {
-    .site-logo img {
-        width: 48px;
-        height: 48px;
-    }
+.card h3 {
+    color: var(--green);
+    margin-bottom: 8px;
 }
 
-/* CHRISTLAND HEADER REDESIGN */
+.card p {
+    color: var(--muted);
+}
+
+/* 5. WEBSITE HEADER AND NAVIGATION */
 .site-header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background: #ffffff;
-    border-bottom: 3px solid #d9b653;
-    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    background: #fff;
+    border-bottom: 3px solid var(--gold);
+    box-shadow: 0 4px 18px rgba(0,0,0,.08);
 }
 
 .header-inner {
@@ -38,32 +176,31 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
+    gap: 18px;
 }
 
 .site-logo {
     display: flex;
     align-items: center;
-    gap: 13px;
+    gap: 12px;
     flex-shrink: 0;
 }
 
 .site-logo img {
-    width: 68px;
-    height: 68px;
+    width: 66px;
+    height: 66px;
     object-fit: contain;
     border-radius: 50%;
     border: 2px solid #e5d29a;
-    background: #fff;
+    background: white;
 }
 
 .brand strong {
     display: block;
-    color: #087443;
+    color: var(--green);
     font-size: 15px;
     font-weight: 800;
     line-height: 1.4;
-    letter-spacing: 0.3px;
 }
 
 .brand small {
@@ -71,91 +208,64 @@
     color: #98772a;
     font-size: 10px;
     letter-spacing: 2px;
-    margin-top: 5px;
+    margin-top: 4px;
 }
 
 .main-nav {
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    flex-wrap: wrap;
-    gap: 8px 13px;
+    gap: 8px 12px;
 }
 
 .main-nav a {
     font-size: 11px;
     font-weight: 700;
-    color: #26382e;
+    white-space: nowrap;
+    color: var(--ink);
     padding: 9px 2px;
-    transition: color 0.2s ease;
+    transition: .2s;
 }
 
 .main-nav a:hover,
 .main-nav a.active {
-    color: #087443;
+    color: var(--green);
 }
 
 .menu-toggle {
     display: none;
+    background: var(--green);
+    color: white;
+    border: 0;
+    border-radius: 6px;
+    padding: 8px 13px;
+    font-size: 22px;
+    cursor: pointer;
 }
 
-@media (max-width: 1050px) {
-    .header-inner {
-        min-height: 85px;
-    }
-
-    .menu-toggle {
-        display: block;
-        background: #087443;
-        color: white;
-        border: 0;
-        border-radius: 6px;
-        padding: 9px 14px;
-        font-size: 22px;
-        cursor: pointer;
-    }
-
-    .main-nav {
-        display: none;
-        position: absolute;
-        top: 85px;
-        left: 0;
-        width: 100%;
-        background: white;
-        padding: 12px 5%;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-        box-shadow: 0 8px 15px rgba(0,0,0,0.1);
-    }
-
-    .main-nav.open {
-        display: flex;
-    }
-
-    .main-nav a {
-        padding: 12px 5px;
-        border-bottom: 1px solid #e6eae6;
-        font-size: 13px;
-    }
+/* 6. PAGE BANNERS */
+.page-banner {
+    padding: 85px 0;
+    background: linear-gradient(120deg, var(--deep), var(--green));
+    color: white;
+    text-align: center;
 }
 
-@media (max-width: 600px) {
-    .site-logo img {
-        width: 52px;
-        height: 52px;
-    }
+.page-banner h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    line-height: 1.2;
+    margin: 10px 0;
+}
 
-    .brand strong {
-        font-size: 12px;
-    }
+.page-banner p {
+    color: #e4eee7;
+}
 
-    .brand small {
-        font-size: 9px;
-        letter-spacing: 1.3px;
-    }
+.page-banner .eyebrow {
+    color: var(--gold);
+}
 
-/* HOMEPAGE HERO REDESIGN */
+/* 7. HOMEPAGE HERO */
 .hero {
     position: relative;
     min-height: 530px;
@@ -164,8 +274,9 @@
     padding: 100px 0;
     overflow: hidden;
     background:
-        linear-gradient(100deg, rgba(3, 45, 27, 0.96), rgba(5, 105, 59, 0.82)),
+        linear-gradient(100deg, rgba(3,45,27,.96), rgba(5,105,59,.82)),
         url('../images/hero-placeholder.svg') center/cover no-repeat;
+    color: white;
 }
 
 .hero .container {
@@ -174,21 +285,18 @@
 }
 
 .hero .eyebrow {
-    display: inline-block;
     color: #f0d47d;
     font-size: 13px;
-    font-weight: 800;
     letter-spacing: 3px;
-    margin-bottom: 12px;
 }
 
 .hero h1 {
     max-width: 850px;
-    color: #ffffff;
+    color: white;
     font-size: clamp(38px, 6vw, 66px);
     line-height: 1.13;
     font-weight: 800;
-    margin: 12px 0 22px;
+    margin: 15px 0 22px;
 }
 
 .hero p {
@@ -206,7 +314,7 @@
     padding: 15px 27px;
     border-radius: 5px;
     font-size: 14px;
-    transition: all 0.3s ease;
+    transition: .3s;
 }
 
 .hero-actions .btn:hover {
@@ -215,21 +323,230 @@
 
 .hero-actions .btn-gold {
     background: #e0bd5b;
-    color: #073d27;
+    color: var(--deep);
 }
 
 .hero-actions .btn-outline {
-    border: 2px solid #ffffff;
-    color: #ffffff;
+    border: 2px solid white;
+    color: white;
     background: transparent;
 }
 
 .hero-actions .btn-outline:hover {
-    background: #ffffff;
-    color: #087443 !important;
+    background: white;
+    color: var(--green) !important;
 }
 
-@media (max-width: 600px) {
+/* 8. AFRICAN PRAISE FESTIVAL COUNTDOWN */
+.countdown-wrap {
+    background: var(--deep);
+    color: white;
+    text-align: center;
+    padding: 55px 0;
+}
+
+.countdown-wrap h2 {
+    font-size: clamp(26px, 4vw, 38px);
+    margin: 8px 0;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin: 25px auto;
+}
+
+.countdown-unit {
+    background: #ffffff12;
+    border: 1px solid #ffffff2b;
+    border-radius: 9px;
+    padding: 16px;
+    min-width: 90px;
+}
+
+.countdown-unit strong {
+    display: block;
+    font-size: 32px;
+    color: var(--gold);
+    line-height: 1.2;
+}
+
+.countdown-unit span {
+    font-size: 12px;
+}
+
+.countdown-message {
+    color: #e5eee7;
+}
+
+.event-time {
+    color: #98772a;
+    font-weight: 700;
+    margin: 5px 0 10px;
+}
+
+/* 9. FOOTER */
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 35px;
+    padding-bottom: 30px;
+}
+
+.site-footer {
+    background: var(--deep);
+    color: white;
+    padding: 45px 0 20px;
+}
+
+.site-footer h3 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.site-footer p,
+.site-footer a {
+    font-size: 14px;
+    color: #d0ddd4;
+}
+
+.site-footer a {
+    display: block;
+    margin: 6px 0;
+}
+
+.copyright {
+    border-top: 1px solid #ffffff30;
+    padding-top: 18px;
+    text-align: center;
+    font-size: 12px;
+    color: #bdcbbf;
+}
+
+/* 10. IMAGE AND CONTENT PLACEHOLDERS */
+.portrait-placeholder,
+.outreach-art {
+    min-height: 330px;
+    border-radius: 12px;
+    background: linear-gradient(140deg,#eaf4ed,#c9dfce);
+    display: grid;
+    place-content: center;
+    text-align: center;
+    color: var(--green);
+    font-size: 24px;
+    font-weight: 800;
+    padding: 25px;
+}
+
+.outreach-art {
+    background: linear-gradient(140deg,#075b35,#0c8b51);
+    color: white;
+}
+
+.outreach-art span {
+    font-size: 14px;
+    color: #f1d982;
+}
+
+.gallery-empty {
+    padding: 55px 20px;
+    text-align: center;
+    background: var(--cream);
+    border: 1px dashed #b7c8ba;
+    border-radius: 12px;
+}
+
+.gallery-symbol {
+    font-size: 42px;
+    color: var(--gold);
+}
+
+.notice-text {
+    margin-top: 20px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.contact-subhead {
+    margin-top: 22px;
+    color: var(--green);
+}
+
+.section-cta {
+    margin-top: 28px;
+}
+
+/* 11. TABLET AND SMALL LAPTOP */
+@media (max-width: 1100px) {
+    .header-inner {
+        min-height: 85px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .main-nav {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 0;
+        width: 100%;
+        padding: 14px 5%;
+        background: white;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        box-shadow: 0 8px 15px rgba(0,0,0,.1);
+    }
+
+    .main-nav.open {
+        display: flex;
+    }
+
+    .main-nav a {
+        padding: 12px 5px;
+        border-bottom: 1px solid var(--line);
+        font-size: 13px;
+    }
+
+    .grid-3 {
+        grid-template-columns: repeat(2, minmax(0,1fr));
+    }
+}
+
+/* 12. MOBILE PHONES */
+@media (max-width: 620px) {
+    .section {
+        padding: 55px 0;
+    }
+
+    .grid-2,
+    .grid-3,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .site-logo {
+        gap: 9px;
+    }
+
+    .site-logo img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .brand strong {
+        font-size: 12px;
+    }
+
+    .brand small {
+        font-size: 9px;
+        letter-spacing: 1.3px;
+    }
+
     .hero {
         min-height: 470px;
         padding: 75px 0;
@@ -248,9 +565,17 @@
         width: fit-content;
         margin-bottom: 12px;
     }
-}
 
-    .site-logo {
-        gap: 9px;
+    .countdown-unit {
+        min-width: 72px;
+        padding: 12px;
+    }
+
+    .countdown-unit strong {
+        font-size: 26px;
+    }
+
+    .page-banner {
+        padding: 60px 0;
     }
 }
