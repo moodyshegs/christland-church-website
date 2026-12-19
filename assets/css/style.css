@@ -22,3 +22,140 @@
         height: 48px;
     }
 }
+
+/* CHRISTLAND HEADER REDESIGN */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #ffffff;
+    border-bottom: 3px solid #d9b653;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.header-inner {
+    min-height: 96px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.site-logo {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    flex-shrink: 0;
+}
+
+.site-logo img {
+    width: 68px;
+    height: 68px;
+    object-fit: contain;
+    border-radius: 50%;
+    border: 2px solid #e5d29a;
+    background: #fff;
+}
+
+.brand strong {
+    display: block;
+    color: #087443;
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 1.4;
+    letter-spacing: 0.3px;
+}
+
+.brand small {
+    display: block;
+    color: #98772a;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px 13px;
+}
+
+.main-nav a {
+    font-size: 11px;
+    font-weight: 700;
+    color: #26382e;
+    padding: 9px 2px;
+    transition: color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: #087443;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+@media (max-width: 1050px) {
+    .header-inner {
+        min-height: 85px;
+    }
+
+    .menu-toggle {
+        display: block;
+        background: #087443;
+        color: white;
+        border: 0;
+        border-radius: 6px;
+        padding: 9px 14px;
+        font-size: 22px;
+        cursor: pointer;
+    }
+
+    .main-nav {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 12px 5%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    }
+
+    .main-nav.open {
+        display: flex;
+    }
+
+    .main-nav a {
+        padding: 12px 5px;
+        border-bottom: 1px solid #e6eae6;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 600px) {
+    .site-logo img {
+        width: 52px;
+        height: 52px;
+    }
+
+    .brand strong {
+        font-size: 12px;
+    }
+
+    .brand small {
+        font-size: 9px;
+        letter-spacing: 1.3px;
+    }
+
+    .site-logo {
+        gap: 9px;
+    }
+}
